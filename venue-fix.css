@@ -1,0 +1,40 @@
+#estate .venue-slide .venue-pair {
+  display: grid !important;
+  position: relative !important;
+  width: 100% !important;
+  aspect-ratio: 16/10 !important;
+  height: auto !important;
+  grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  grid-template-rows: minmax(0,1fr) !important;
+  overflow: hidden !important;
+  gap: 0 !important;
+}
+#estate .venue-pair:has(img:only-child),
+#estate .venue-pair:has(.venue-empty) {
+  grid-template-columns: 1fr !important;
+}
+#estate .venue-pair img {
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+#estate .venue-empty {
+  display: none !important;
+}
+#estate .venue-controls {
+  height: 48px !important;
+  margin: 12px auto !important;
+}
+#estate .venue-controls span {
+  width: 90px;
+  text-align: center;
+}
+#estate .venue-radio {
+  top: 0 !important;
+  left: 0 !important;
+}
+#estate .venue-carousel {
+  overflow-anchor: none;
+}
