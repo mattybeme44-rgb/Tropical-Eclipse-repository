@@ -1,0 +1,12 @@
+.git/
+.wrangler/
+.DS_Store
+**/.DS_Store
+*.backup
+*.before-photo-viewer
+*.carousel-backup
+*.rooms-backup
+update-onsite.py
+wrangler.jsonc
+booking-worker.js
+.assetsignore
